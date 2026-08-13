@@ -1,0 +1,38 @@
+{
+  "name": "payflow-backend",
+  "version": "1.0.0",
+  "description": "PayFlow - Payment orchestration and transaction processing simulator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed:gateways": "node src/utils/seedGateways.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [
+    "payments",
+    "orchestration",
+    "idempotency",
+    "redis",
+    "mongodb"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "mongoose": "^8.5.0",
+    "morgan": "^1.10.0",
+    "redis": "^4.7.0",
+    "swagger-ui-express": "^5.0.1",
+    "uuid": "^9.0.1",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "mongodb-memory-server": "^11.2.0",
+    "nodemon": "^3.1.4",
+    "supertest": "^7.2.2"
+  }
+}
